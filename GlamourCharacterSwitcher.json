@@ -2,7 +2,7 @@
   "Author": "Z3phy0ne",
   "Name": "Glamourer Character Control",
   "InternalName": "GlamourCharacterSwitcher",
-  "AssemblyVersion": "1.4.3.0",
+  "AssemblyVersion": "1.5.0.0",
   "Description": "Independent folders for characters, height and physics.\nSwitch profiles with /gcc or buttons.\nOptional Penumbra redraw in Settings.",
   "Punchline": "Control Glamourer profiles in independent folders with /gcc.",
   "ApplicableVersion": "any",
